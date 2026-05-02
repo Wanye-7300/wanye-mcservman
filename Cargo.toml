@@ -1,0 +1,13 @@
+[package]
+name = "wanye-mcservman"
+version = "0.1.0"
+edition = "2024"
+description = "A program to manage Minecraft servers"
+authors = ["Chen Siyuan <chensiyuan-2009@outlook.com>"]
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+log = "0.4.29"
+spdlog-rs = "0.5.3"
+tokio = { version = "1.52.1", features = ["full"] }
